@@ -1,0 +1,513 @@
+   .modalFixed {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    transition: opacity 0.3s;
+  }
+  
+  .visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+  .hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* Painel lateral */
+  .drawer {
+    position: fixed;
+    top: 4rem;
+    right: 0;
+    height: 100%;
+    width: 608px;
+    max-width: 608px;
+    background: #252628;
+    padding: 48px 67px 40px 68px;
+    box-shadow: 0 0 16px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    border-left: 1px solid rgba(255,255,255,0.06);
+  }
+  
+  .drawerOpen {
+    transform: translateX(0);
+  }
+  
+  .drawerClosed {
+    transform: translateX(100%);
+  }
+  
+  /* Botão fechar do drawer */
+  .closeButton {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 32px;
+    height: 32px;
+    padding: 8px;
+    border-radius: 2px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    filter: brightness(0) invert(1);
+    transition: color 0.2s;
+  }
+  
+  .closeButton:hover {
+    color: #f87171;
+  }
+  
+  /* Inputs e Form */
+  .taskTitleInput {
+    margin-top: 16px;
+    width: 100%;
+    max-width: 473px;
+    height: 66px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #fff;
+    background: transparent;
+    border: none;
+    outline: none;
+  }
+  
+  .dividerLine {
+    width: 100%;
+    border-bottom: 1px solid #4E4E4E;
+    margin-bottom: 16px;
+  }
+  
+  .fieldCol {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .fieldGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .fieldLabel {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+  }
+  
+  .fieldInput {
+    width: 153px;
+    height: 36px;
+    padding: 4px 8px;
+    color: #fff;
+    background: transparent;
+    border-radius: 6px;
+    border: 1px solid #4E4E4E;
+    outline: none;
+    transition: 0.2s;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .fieldInput:focus {
+    border-color: #fff;
+    box-shadow: 0 0 0 2px rgba(255,255,255,0.06);
+  }
+  
+  .descLabel {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+  }
+  
+  .descInput {
+    width: 100%;
+    max-width: 584px;
+    min-height: 100px;
+    resize: vertical;
+    padding: 8px;
+    border-radius: 6px;
+    background: transparent;
+    border: 1px solid #4E4E4E;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    transition: 0.2s;
+  }
+  
+  .descInput:focus {
+    border-color: #fff;
+    box-shadow: 0 0 0 2px rgba(255,255,255,0.06);
+  }
+  
+  /* Salvar */
+  .saveButton {
+    width: 100%;
+    max-width: 608px;
+    background: #fff;
+    color: #000;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 12px 0;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .saveButton:hover {
+    background: #4E4E4E;
+    color: #fff;
+  }
+  
+  /* Linha de botões */
+  .buttonRow {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  
+
+  
+  .deleteBtnUpdate {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(193, 0, 0, 0.12);
+  }
+
+  .confirmOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .confirmWrapper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 100000;
+    transform: translate(-50%, -50%);
+  }
+  
+  /* Caixa do popup */
+  .confirmModal {
+    background: #252628;
+    color: #fff;
+    width: 350px;
+    padding: 26px 20px 22px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0px 8px 26px rgba(0,0,0,0.3);
+    position: relative;
+  }
+  
+  /* Botão de fechar */
+  .confirmCloseButton {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    font-size: 1.3rem;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.18s;
+  }
+  
+  .confirmCloseButton:hover {
+    color: #f87171;
+  }
+  
+  /* Título */
+  .confirmTitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 4px;
+    color: #fff;
+  }
+  
+  /* Subtexto */
+  .confirmTextBottom {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #ccc;
+    margin-top: -4px;
+  }
+  
+
+  .confirmDeleteBtn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #330f0f;
+    border: 1px solid #5c0000;
+    color: #ff3b3b;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.18s;
+  }
+  
+  .confirmDeleteBtn:hover {
+    background: #4e0e0e;
+    color: #ff6b6b;
+  }
+  
+  .overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.82);
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modal {
+    background: #252628;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 32px 24px 22px 24px;
+    border-radius: 16px;
+    box-shadow: 0 6px 32px rgba(0, 0, 0, 0.18);
+    max-width: 413px;
+    width: 100%;
+    color: #fff;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .closeButton {
+    position: absolute;
+    top: 57px;
+    left: 20px;
+  }
+
+  
+  .title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 19.2px;
+    font-weight: 600;
+    margin-bottom: 0;
+    white-space: normal;
+    word-wrap: break-word;
+  }
+  
+  .textobottom {
+    padding-top: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.3;
+    margin: 0;
+    color: inherit;
+  }
+  
+  .deleteBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 6px;
+    background: none;
+    border: none;
+    color: #C10000;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s;
+  }
+  
+  .deleteBtn img {
+    transform: translateY(-1.2px);
+  }
+  
+
+
+  .fieldInput {
+    color: #fff;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid #4E4E4E;
+  }
+  
+  select.fieldInput {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    padding-right: 32px; 
+    background-image: linear-gradient(45deg, transparent 50%, #fff 50%),
+                      linear-gradient(135deg, #fff 50%, transparent 50%);
+    background-position: calc(100% - 14px) calc(1em + 2px), calc(100% - 10px) calc(1em + 2px);
+    background-size: 6px 6px, 6px 6px;
+    background-repeat: no-repeat;
+    background-color: rgba(255,255,255,0.02);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  select.fieldInput option {
+    background: #252628;
+    color: #fff;
+  }
+
+  select.fieldInput:hover,
+  select.fieldInput:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.03);
+  }
+  
+  @media (hover: hover) {
+    select.fieldInput option:hover {
+      background: rgba(255,255,255,0.04);
+    }
+  }
+
+
+  .closeButton2 {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+  
+    width: 30px;
+    height: 30px;
+  
+    border-radius: 50%;
+    background: #ffffff;      
+    border: none;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    font-size: 25px;          
+    color: #252628;  
+  
+    cursor: pointer;
+  }
+
+@media (max-width: 768px) {
+
+  .drawer {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    height: 100vh !important;
+
+    padding: 30px 16px 20px 16px !important;
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+
+    box-sizing: border-box !important;
+
+    border-left: none !important;
+  }
+
+  .drawer * {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .closeButton,
+  .closeButton2 {
+    position: fixed !important;
+    top: 16px !important;
+    right: 16px !important;
+
+    width: 38px !important;
+    height: 38px !important;
+
+    background: white !important;
+    color: #252628 !important;
+
+    border-radius: 50% !important;
+    z-index: 999999 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    font-size: 24px !important;
+  }
+
+  .taskTitleInput,
+  .descInput,
+  .fieldInput,
+  select.fieldInput,
+  .saveButton,
+  .dividerLine {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .descInput {
+    min-height: 130px;
+  }
+
+  .fieldCol {
+    width: 100%;
+  }
+
+  .fieldGroup {
+    width: 100%;
+  }
+}
+
+.mobileCloseAboveTitle {
+  display: none;               
+  position: fixed;             
+  top: -35px;                   
+  left: 12px;                  
+  width: 36px;
+  height: 36px;
+  padding: 4px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 1200000;
+  align-items: center;
+  justify-content: center;
+
+  transform: translateY(56px); 
+  transition: transform 160ms ease, opacity 150ms ease;
+}
+
+.mobileCloseAboveTitle img {
+  width: 22px;
+  height: 22px;
+  display: block;
+  filter: invert(1);
+}
+
+@media (max-width: 768px) {
+  .mobileCloseAboveTitle {
+    display: inline-flex;
+  }
+  .closeButton {
+    display: none !important;
+  }
+}
+

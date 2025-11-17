@@ -1,0 +1,43 @@
+.priorityBox {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 13.33px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+  width: 126px;
+  height: 28px;
+  border-radius: 4px;
+  gap: 10px;
+  opacity: 1;
+  padding: 4px 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.low {
+  background-color: #46f7b7;
+  color: #065f46;
+}
+
+.medium {
+  background-color: #f5eb88;
+  color: #78350f;
+}
+
+.high {
+  background-color: #ffa775;
+  color: #7c2d12;
+}
+
+.veryHigh {
+  background-color: #f27f77;
+  color: #7f1d1d;
+}
+
+.default {
+  background-color: #78716c;
+  color: #292524;
+}

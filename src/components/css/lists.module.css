@@ -1,0 +1,150 @@
+.boardContainer {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 24px;
+  padding: 120px 40px 0 40px;
+  align-items: flex-start;
+  
+  overflow-x: auto;
+  overflow-y: visible;  
+
+  white-space: nowrap;
+  width: 100%;
+  box-sizing: border-box;
+
+  height: auto;
+}
+
+
+.listCard {
+  flex: 0 0 auto;
+  background-color: #252628;
+  border: 1px solid #4E4E4E;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 477px;
+  max-width: 100%;
+  box-sizing: border-box;
+  color: white;
+}
+
+.listHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.listTitle {
+  width: 445;
+  height: 48;
+  justify-content: space-between;
+  opacity: 1;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.optionsIcon {
+  font-weight: bold;
+  font-size: 1.25rem;
+  cursor: pointer;
+  color: white;
+  background-color: transparent;
+  border: none;
+  animation-timing-function: ease-out;
+  animation-duration: 300ms;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 4px;
+}
+
+.optionsIcon:hover {
+  background-color: #4E4E4E;
+}
+
+.optionsIcon:active {
+  background-color: #343333;
+  transform: scale(0.98);
+  transition: transform 0.1s ease;
+}
+
+.newTaskButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 152px;
+  height: 44px;
+  border-radius: 4px;
+  padding: 10px;
+  background-color: transparent;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0;
+  cursor: pointer;
+  border: none;
+  animation-timing-function: ease-out;
+  animation-duration: 300ms;
+}
+
+.newTaskButton:hover {
+  background-color: #4E4E4E;
+}
+
+.plusCircle {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1rem;
+}
+
+.listTitle[type="text"],
+.listTitle.inputMode {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #4E4E4E;
+  padding: 4px 0 2px;
+  outline: none;
+  font-weight: 600;
+  color: #fff;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+
+.listTitle[type="text"]:focus,
+.listTitle.inputMode:focus {
+  border-bottom-color: #fff;
+}
+
+@media (max-width: 900px) {
+  .boardContainer {
+    flex-direction: column;   
+    flex-wrap: nowrap;
+    white-space: normal;      
+    overflow-x: hidden;       
+    overflow-y: auto;         
+    height: auto;
+    padding: 100px 20px 40px 20px;
+  }
+
+  .listCard {
+    width: 100% !important;  
+    max-width: unset;
+  }
+}

@@ -1,0 +1,34 @@
+.doneButton {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 0;
+    border-radius: 8px;
+    transition: background 0.18s;
+  }
+  
+  .icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1.5px dashed white;
+    padding: 2px;
+  }
+  
+  .completed .icon {
+    border-color: #096343;
+    color: #096343;
+  }
+  
+  .doneText {
+    color: #22c55e;
+    font-size: 14px;
+  }
+  
+  .toDoText {
+    color: #fff;
+    font-size: 14px;
+  }

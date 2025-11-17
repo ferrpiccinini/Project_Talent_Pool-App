@@ -1,0 +1,48 @@
+.taskDateContainer {
+  margin-top: 0.5rem;
+}
+
+.taskItem {
+  background-color: transparent;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #4E4E4E;
+  margin-bottom: 0.8rem;
+}
+
+.completed {
+  background: transparent;
+  opacity: 0.6; 
+}
+
+
+.taskNav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.taskTitle {
+  font-weight: 600;
+  font-size: 1rem;
+  color: white;
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 19.2px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+}
+
+.taskDescription {
+  font-size: 0.875rem;
+  color: white;
+  margin-top: 0.25rem;
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+

@@ -1,0 +1,12 @@
+
+body {
+  background-color: #252628;
+  overflow-x: hidden;
+  font-family: "Poppins";
+}
+
+@media (max-width: 768px) {
+  body.hide-navbar .navbar {
+    display: none !important;
+  }
+}

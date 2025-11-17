@@ -1,0 +1,61 @@
+.taskDateContainer {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: 132px;
+  height: 28px;
+  border-radius: 4px;
+  padding: 4px 8px;
+  opacity: 1;
+  background-color: transparent;
+  box-sizing: border-box;
+
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 13.33px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.calendarIcon {
+  width: 16px;
+  height: 16px;
+  opacity: 1;
+  display: block;
+}
+
+.near {
+  background-color: #fecaca;
+  color: #7f1d1d;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+
+
+.mid {
+  background-color: #fde68a;
+  color: #78350f;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.far {
+  background-color: #bbf7d0;
+  color: #14532d;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.past {
+  background-color: #e7e5e4;
+  color: #3f3f46;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.taskDateContainer .near {
+  background: linear-gradient(258.85deg, #381D1D 0.2%, #553434 99.8%);
+
+}

@@ -1,0 +1,53 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: transparent;
+}
+
+.menu {
+  position: absolute;
+  right: 0;
+  top: 42px;
+  min-width: 140px;
+  background: #2A2A2A;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.13);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  padding: 2px 0;
+  gap: 2px;
+}
+
+.menuButton {
+  width: 100%;
+  text-align: left;
+  padding: 8px 18px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 0.96rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  transition: background 0.18s;
+}
+
+.menuButton:hover {
+  background: rgba(255,255,255,0.09);
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+}
+
+.deleteButton {
+  color: #d7263d;
+}
